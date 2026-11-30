@@ -1,11 +1,1 @@
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
-    toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
-  });
-}
-const year = document.querySelector('#year');
-if (year) year.textContent = new Date().getFullYear();
+const menuButton=document.querySelector('.menu');const nav=document.querySelector('#nav');if(menuButton&&nav){menuButton.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(opened));});}const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();
